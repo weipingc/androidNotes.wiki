@@ -34,9 +34,4 @@ Open Android Studio > Preferences > HTTP Proxy
 * Open Android Studio > Preferences > Build, Execution, Deployment > Gradle >Android Studio, then 
 * Check "Enable embedded Maven repository" box.
 
-    Gradle Settings
-
-    Select OK on the settings window.
-    Follow the errors and install all the missing components.
-
 End
