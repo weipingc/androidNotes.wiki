@@ -7,4 +7,28 @@
 * After successfully installing, open the application.
 * On the first run, Android Studio will ask for the path to the SDK tools. Make sure to point to the tools in your local library directory, and not the "Users/Shared/" directory.
 
+## Proxy Settings
+Studio Settings
+
+    Open Android Studio > Preferences > HTTP Proxy
+
+Option 1: Check the "Manual Proxy configuration" and fill in the following:
+
+            Host name - in00pxy1.opr.statefarm.org
+            Port number - 9000
+            No proxy for - *.opr.statefarm.org
+            Check Proxy authentication checkbox
+            Type in your alias and SFNet password for the "Login" and "Password" fields.
+            Make sure the "Remember" is checked so you don't have to type in your credentials repeatedly.
+Option 2: Select "Auto-detect proxy settings", check the "Automatic proxy configuration URL:" option and use "http://mp00mps02.opr.statefarm.org/proxy.js"
+
+    Let's check if all the fields are correct - click on check connection button and type in "https://www.google.com" and press OK. If you get a connection successful message, you can proceed. Else double check if all the proxy settings are correct.
+
+    Open Android Studio > Preferences > Build, Execution, Deployment > Gradle >Android Studio, then check "Enable embedded Maven repository" box.
+
+    Gradle Settings
+
+    Select OK on the settings window.
+    Follow the errors and install all the missing components.
+
 End
